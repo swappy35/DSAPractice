@@ -4,7 +4,11 @@ import java.util.HashMap;
 import java.util.Map;
 
 public class Q9 {
-
+//    You are given an integer array prices, where prices[i]
+//    represents the price of a stock on the ith day.
+//
+//    Find the maximum profit you can achieve by choosing one
+//    day to buy the stock and a different future day to sell it.
     static void main() {
 
         int[] arr =
